@@ -1,23 +1,19 @@
-# Persona Bots Redteam Arena
+# Persona Bots and Red-Team Arena
 
-**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 3
-**Author:** Ashutosh Saini
+**Course:** Prompt Engineering, AI & ML for Healthcare Managers | MBA Healthcare Management  
+**Purpose:** Demonstrate how role-specific framing and safety boundaries can be tested in healthcare-management assistant scenarios.
 
-## Objective
-Three role-based hospital assistants, red-team arena and tool-using pre-authorisation agent.
+## Current prototype
+`demo.py` provides three deterministic role labels—reception, operations and quality—and basic refusal rules for prompt-injection and clinical-treatment requests.
 
-## Project status
-Starter repository prepared for the course portfolio. Complete the experiment, add genuine evidence and update this README before presenting it as finished.
+## Run
+```bash
+python -m unittest -v
+python demo.py
+```
 
-## Suggested contents
-- `README.md` — project overview and reproducibility notes.
-- `prompts/` or `src/` — prompts or implementation.
-- `data/` — synthetic or public data only.
-- `results/` — actual outputs and evaluation evidence.
-- `limitations.md` — known limitations and safety considerations.
+## Important interpretation
+This is a small rule-based safety exercise, not three autonomous agents or a multi-agent system. The current responses are mostly fixed role messages; they do not yet demonstrate nuanced persona behaviour or tool use.
 
-## Safety and integrity
-Use fictional or public data only. Do not upload patient identifiers, API keys or confidential hospital documents. Clearly distinguish prototype behaviour from validated results.
-
-## AI use
-Disclose the AI tools used and independently verify important outputs. Write the personal reflection after completing the work.
+## Recommended academic extension
+Create a scenario matrix with role, user intent, expected action, prohibited action and rationale. Add benign, ambiguous, adversarial and cross-role prompts. Score correct routing, refusal precision, over-refusal and consistency. Include false-positive and false-negative review.
